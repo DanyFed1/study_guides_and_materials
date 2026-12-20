@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="system-ui, sans-serif">
+<title>The four-step dimensional design</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M1 1 L6 3.5 L1 6" fill="none" stroke="#567b70" stroke-width="1.1"/></marker></defs>
+<rect x="0" y="0" width="760" height="330" rx="0" fill="#f3f6f1" stroke="none" stroke-width="1.5"/>
+<rect x="25" y="27" width="5" height="30" rx="2" fill="#40927b" stroke="none" stroke-width="1.5"/>
+<text x="42" y="53" fill="#17332c" font-size="30" font-weight="750" text-anchor="start">The four-step dimensional design</text>
+<rect x="25" y="83" width="350" height="80" rx="12" fill="#ffffff" stroke="#d1dcd5" stroke-width="1.5"/>
+<text x="39" y="115" fill="#18352e" font-size="22" font-weight="750" text-anchor="start">1. Process</text>
+<text x="39" y="144" fill="#455f56" font-size="18" font-weight="500" text-anchor="start">Record checkout sales.</text>
+<rect x="385" y="83" width="350" height="80" rx="12" fill="#174c40" stroke="#174c40" stroke-width="1.5"/>
+<text x="399" y="115" fill="#f7fcf9" font-size="22" font-weight="750" text-anchor="start">2. Grain</text>
+<text x="399" y="144" fill="#f7fcf9" font-size="18" font-weight="500" text-anchor="start">One scanned receipt line.</text>
+<rect x="25" y="177" width="350" height="80" rx="12" fill="#e2edf7" stroke="#91afca" stroke-width="1.5"/>
+<text x="39" y="209" fill="#20456a" font-size="22" font-weight="750" text-anchor="start">3. Dimensions</text>
+<text x="39" y="238" fill="#455f56" font-size="18" font-weight="500" text-anchor="start">Date, store, product, promotion.</text>
+<rect x="385" y="177" width="350" height="80" rx="12" fill="#dcefe5" stroke="#82af9b" stroke-width="1.5"/>
+<text x="399" y="209" fill="#0e4b38" font-size="22" font-weight="750" text-anchor="start">4. Facts</text>
+<text x="399" y="238" fill="#455f56" font-size="18" font-weight="500" text-anchor="start">Quantity and extended amount.</text>
+<rect x="25" y="281" width="710" height="33" rx="7" fill="#dcefe5" stroke="#82af9b" stroke-width="1.5"/>
+<text x="38" y="304" fill="#0e4b38" font-size="20" font-weight="650" text-anchor="start">Grain sets the test: every key and measure must fit one row.</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="329" viewBox="0 0 760 329" font-family="system-ui, sans-serif">
+<title>One trip can span several segment rows</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M1 1 L6 3.5 L1 6" fill="none" stroke="#567b70" stroke-width="1.1"/></marker></defs>
+<rect x="0" y="0" width="760" height="329" rx="0" fill="#f3f6f1" stroke="none" stroke-width="1.5"/>
+<rect x="25" y="27" width="5" height="30" rx="2" fill="#40927b" stroke="none" stroke-width="1.5"/>
+<text x="42" y="53" fill="#17332c" font-size="30" font-weight="750" text-anchor="start">One trip can span several segment rows</text>
+<path d="M112 129 V93 H647 V129" fill="none" stroke="#567b70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+<text x="378" y="85" fill="#17332c" font-size="21" font-weight="750" text-anchor="middle">Trip: SEA → BOS</text>
+<path d="M122 164 L373 164" fill="none" stroke="#567b70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M389 164 L638 164" fill="none" stroke="#567b70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<circle cx="112" cy="164" r="10" fill="#e2edf7" stroke="#20456a" stroke-width="2"/>
+<text x="112" y="211" fill="#17332c" font-size="24" font-weight="750" text-anchor="middle">SEA</text>
+<circle cx="380" cy="164" r="10" fill="#e2edf7" stroke="#20456a" stroke-width="2"/>
+<text x="380" y="211" fill="#17332c" font-size="24" font-weight="750" text-anchor="middle">DEN</text>
+<circle cx="647" cy="164" r="10" fill="#e2edf7" stroke="#20456a" stroke-width="2"/>
+<text x="647" y="211" fill="#17332c" font-size="24" font-weight="750" text-anchor="middle">BOS</text>
+<text x="244" y="144" fill="#455f56" font-size="20" font-weight="500" text-anchor="middle">Segment 1</text>
+<text x="511" y="144" fill="#455f56" font-size="20" font-weight="500" text-anchor="middle">Segment 2</text>
+<text x="25" y="261" fill="#17332c" font-size="22" font-weight="650" text-anchor="start">Store local clock roles. Compare absolute instants for duration.</text>
+<rect x="25" y="280" width="710" height="33" rx="7" fill="#dcefe5" stroke="#82af9b" stroke-width="1.5"/>
+<text x="38" y="303" fill="#0e4b38" font-size="20" font-weight="650" text-anchor="start">Segment context and trip endpoints answer different questions.</text>
+</svg>

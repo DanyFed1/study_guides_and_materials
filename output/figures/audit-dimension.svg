@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="307" viewBox="0 0 760 307" font-family="system-ui, sans-serif">
+<title>Audit context travels with the fact</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M1 1 L6 3.5 L1 6" fill="none" stroke="#567b70" stroke-width="1.1"/></marker></defs>
+<rect x="0" y="0" width="760" height="307" rx="0" fill="#f3f6f1" stroke="none" stroke-width="1.5"/>
+<rect x="25" y="27" width="5" height="30" rx="2" fill="#40927b" stroke="none" stroke-width="1.5"/>
+<text x="42" y="53" fill="#17332c" font-size="30" font-weight="750" text-anchor="start">Audit context travels with the fact</text>
+<path d="M321 146 L403 146" fill="none" stroke="#567b70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="363" y="126" fill="#17332c" font-size="20" font-weight="700" text-anchor="middle">Key A7</text>
+<rect x="25" y="86" width="294" height="130" rx="12" fill="#174c40" stroke="#174c40" stroke-width="1.5"/>
+<text x="39" y="118" fill="#f7fcf9" font-size="22" font-weight="750" text-anchor="start">Employee-month fact</text>
+<text x="39" y="147" fill="#f7fcf9" font-size="19" font-weight="500" text-anchor="start">Month · employee version</text>
+<text x="39" y="170" fill="#f7fcf9" font-size="19" font-weight="500" text-anchor="start">Workforce measures</text>
+<text x="39" y="193" fill="#f7fcf9" font-size="19" font-weight="500" text-anchor="start">Audit key A7</text>
+<rect x="405" y="86" width="330" height="130" rx="12" fill="#e2edf7" stroke="#91afca" stroke-width="1.5"/>
+<text x="419" y="118" fill="#20456a" font-size="22" font-weight="750" text-anchor="start">Audit dimension</text>
+<text x="419" y="147" fill="#455f56" font-size="19" font-weight="500" text-anchor="start">A7 · load batch B42</text>
+<text x="419" y="170" fill="#455f56" font-size="19" font-weight="500" text-anchor="start">Corrected source flag</text>
+<text x="419" y="193" fill="#455f56" font-size="19" font-weight="500" text-anchor="start">Processing version</text>
+<rect x="25" y="258" width="710" height="33" rx="7" fill="#dcefe5" stroke="#82af9b" stroke-width="1.5"/>
+<text x="38" y="281" fill="#0e4b38" font-size="20" font-weight="650" text-anchor="start">Filter or trace data quality without altering the observation grain.</text>
+</svg>

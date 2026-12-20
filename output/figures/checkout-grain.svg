@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="350" viewBox="0 0 760 350" font-family="system-ui, sans-serif">
+<title>Three rows, two receipts</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M1 1 L6 3.5 L1 6" fill="none" stroke="#567b70" stroke-width="1.1"/></marker></defs>
+<rect x="0" y="0" width="760" height="350" rx="0" fill="#f3f6f1" stroke="none" stroke-width="1.5"/>
+<rect x="25" y="27" width="5" height="30" rx="2" fill="#40927b" stroke="none" stroke-width="1.5"/>
+<text x="42" y="53" fill="#17332c" font-size="30" font-weight="750" text-anchor="start">Three rows, two receipts</text>
+<rect x="25" y="90" width="710" height="43" rx="7" fill="#174c40" stroke="none" stroke-width="1.5"/>
+<text x="36" y="118.5" fill="#ffffff" font-size="19" font-weight="700" text-anchor="start">Receipt</text>
+<text x="161" y="118.5" fill="#ffffff" font-size="19" font-weight="700" text-anchor="start">Line</text>
+<text x="263" y="118.5" fill="#ffffff" font-size="19" font-weight="700" text-anchor="start">Product</text>
+<text x="461" y="118.5" fill="#ffffff" font-size="19" font-weight="700" text-anchor="start">Quantity</text>
+<text x="581" y="118.5" fill="#ffffff" font-size="19" font-weight="700" text-anchor="start">Extended</text>
+<rect x="25" y="133" width="710" height="43" rx="2" fill="#dcefe5" stroke="#82af9b" stroke-width="1.5"/>
+<text x="36" y="161.5" fill="#0e4b38" font-size="20" font-weight="650" text-anchor="start">R102</text>
+<text x="161" y="161.5" fill="#0e4b38" font-size="20" font-weight="650" text-anchor="start">1</text>
+<text x="263" y="161.5" fill="#0e4b38" font-size="20" font-weight="650" text-anchor="start">Coffee</text>
+<text x="461" y="161.5" fill="#0e4b38" font-size="20" font-weight="650" text-anchor="start">2</text>
+<text x="581" y="161.5" fill="#0e4b38" font-size="20" font-weight="650" text-anchor="start">10.00</text>
+<rect x="25" y="176" width="710" height="43" rx="2" fill="#dcefe5" stroke="#82af9b" stroke-width="1.5"/>
+<text x="36" y="204.5" fill="#0e4b38" font-size="20" font-weight="650" text-anchor="start">R102</text>
+<text x="161" y="204.5" fill="#0e4b38" font-size="20" font-weight="650" text-anchor="start">2</text>
+<text x="263" y="204.5" fill="#0e4b38" font-size="20" font-weight="650" text-anchor="start">Tea</text>
+<text x="461" y="204.5" fill="#0e4b38" font-size="20" font-weight="650" text-anchor="start">1</text>
+<text x="581" y="204.5" fill="#0e4b38" font-size="20" font-weight="650" text-anchor="start">3.00</text>
+<rect x="25" y="219" width="710" height="43" rx="2" fill="#ffffff" stroke="#d1dcd5" stroke-width="1.5"/>
+<text x="36" y="247.5" fill="#18352e" font-size="20" font-weight="500" text-anchor="start">R103</text>
+<text x="161" y="247.5" fill="#18352e" font-size="20" font-weight="500" text-anchor="start">1</text>
+<text x="263" y="247.5" fill="#18352e" font-size="20" font-weight="500" text-anchor="start">Coffee</text>
+<text x="461" y="247.5" fill="#18352e" font-size="20" font-weight="500" text-anchor="start">1</text>
+<text x="581" y="247.5" fill="#18352e" font-size="20" font-weight="500" text-anchor="start">5.00</text>
+<text x="29" y="291" fill="#17332c" font-size="24" font-weight="700" text-anchor="start">R102 basket  =  10.00 + 3.00  =  13.00</text>
+<rect x="25" y="301" width="710" height="33" rx="7" fill="#dcefe5" stroke="#82af9b" stroke-width="1.5"/>
+<text x="38" y="324" fill="#0e4b38" font-size="20" font-weight="650" text-anchor="start">Coffee is sold twice. Receipt and line preserve both events.</text>
+</svg>

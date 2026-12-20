@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="367" viewBox="0 0 760 367" font-family="system-ui, sans-serif">
+<title>A single account with two owners</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M1 1 L6 3.5 L1 6" fill="none" stroke="#567b70" stroke-width="1.1"/></marker></defs>
+<rect x="0" y="0" width="760" height="367" rx="0" fill="#f3f6f1" stroke="none" stroke-width="1.5"/>
+<rect x="25" y="27" width="5" height="30" rx="2" fill="#40927b" stroke="none" stroke-width="1.5"/>
+<text x="42" y="53" fill="#17332c" font-size="30" font-weight="750" text-anchor="start">A single account with two owners</text>
+<path d="M272 155 H330 V129 H373" fill="none" stroke="#567b70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M330 155 V239 H373" fill="none" stroke="#567b70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="25" y="110" width="246" height="112" rx="12" fill="#174c40" stroke="#174c40" stroke-width="1.5"/>
+<text x="39" y="142" fill="#f7fcf9" font-size="22" font-weight="750" text-anchor="start">Account A10</text>
+<text x="39" y="171" fill="#f7fcf9" font-size="20" font-weight="500" text-anchor="start">Closing balance 200</text>
+<rect x="374" y="83" width="361" height="91" rx="12" fill="#e2edf7" stroke="#91afca" stroke-width="1.5"/>
+<text x="388" y="115" fill="#20456a" font-size="22" font-weight="750" text-anchor="start">Owner U1 · 50% weight</text>
+<text x="388" y="144" fill="#455f56" font-size="18" font-weight="500" text-anchor="start">Full exposure 200 · allocated 100</text>
+<rect x="374" y="193" width="361" height="91" rx="12" fill="#dcefe5" stroke="#82af9b" stroke-width="1.5"/>
+<text x="388" y="225" fill="#0e4b38" font-size="22" font-weight="750" text-anchor="start">Owner U2 · 50% weight</text>
+<text x="388" y="254" fill="#455f56" font-size="18" font-weight="500" text-anchor="start">Full exposure 200 · allocated 100</text>
+<rect x="25" y="318" width="710" height="33" rx="7" fill="#dcefe5" stroke="#82af9b" stroke-width="1.5"/>
+<text x="38" y="341" fill="#0e4b38" font-size="20" font-weight="650" text-anchor="start">Portfolio balance remains 200. Weights require business approval.</text>
+</svg>

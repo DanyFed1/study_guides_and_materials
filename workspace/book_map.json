@@ -1,0 +1,470 @@
+{
+  "guide_id": "warehouse-toolkit",
+  "short_title": "Warehouse Toolkit",
+  "citation_mode": "printed",
+  "visuals_required": true,
+  "title": "The Data Warehouse Toolkit",
+  "subtitle": "The Complete Guide to Dimensional Modeling",
+  "edition": 2,
+  "authors": [
+    "Ralph Kimball",
+    "Margy Ross"
+  ],
+  "publisher": "John Wiley & Sons",
+  "copyright_year": 2002,
+  "pdf_pages": 447,
+  "printed_to_pdf_offset": 26,
+  "toc_pdf_pages": [
+    7,
+    15
+  ],
+  "excluded": [
+    "Front matter",
+    "Glossary (printed pp. 389–418)",
+    "Index (printed p. 419 onward)"
+  ],
+  "audience": "Data warehouse and analytics practitioners familiar with relational databases and joins.",
+  "central_themes": [
+    "Declare grain first",
+    "Model business processes with dimensions and facts",
+    "Integrate through shared dimensions and fact definitions",
+    "Preserve time semantics throughout loading and querying"
+  ],
+  "maximum_words": 13600,
+  "chapters": [
+    {
+      "id": "CH01",
+      "title": "Dimensional Modeling Primer",
+      "printed_pages": [
+        1,
+        27
+      ],
+      "pdf_pages": [
+        27,
+        53
+      ],
+      "main_subjects": [
+        "presentation architecture",
+        "fact and dimension tables",
+        "additivity"
+      ],
+      "dependencies": [],
+      "priority_score": 98,
+      "importance": "Must know",
+      "word_allocation": 1050,
+      "extraction_challenges": "Layout-sensitive diagrams and tables. Running headings and occasional watermark text."
+    },
+    {
+      "id": "CH02",
+      "title": "Retail Sales",
+      "printed_pages": [
+        29,
+        65
+      ],
+      "pdf_pages": [
+        55,
+        91
+      ],
+      "main_subjects": [
+        "design sequence",
+        "sales grain",
+        "promotion coverage",
+        "surrogate keys"
+      ],
+      "dependencies": [
+        "CH01"
+      ],
+      "priority_score": 100,
+      "importance": "Must know",
+      "word_allocation": 1200,
+      "extraction_challenges": "Layout-sensitive diagrams and tables. Running headings and occasional watermark text."
+    },
+    {
+      "id": "CH03",
+      "title": "Inventory",
+      "printed_pages": [
+        67,
+        88
+      ],
+      "pdf_pages": [
+        93,
+        114
+      ],
+      "main_subjects": [
+        "fact grains",
+        "bus matrix",
+        "conformance",
+        "drill across"
+      ],
+      "dependencies": [
+        "CH01",
+        "CH02"
+      ],
+      "priority_score": 98,
+      "importance": "Must know",
+      "word_allocation": 1100,
+      "extraction_challenges": "Layout-sensitive diagrams and tables. Running headings and occasional watermark text."
+    },
+    {
+      "id": "CH04",
+      "title": "Procurement",
+      "printed_pages": [
+        89,
+        105
+      ],
+      "pdf_pages": [
+        115,
+        131
+      ],
+      "main_subjects": [
+        "procurement facts",
+        "slowly changing dimensions"
+      ],
+      "dependencies": [
+        "CH02",
+        "CH03"
+      ],
+      "priority_score": 97,
+      "importance": "Must know",
+      "word_allocation": 1050,
+      "extraction_challenges": "Layout-sensitive diagrams and tables. Running headings and occasional watermark text."
+    },
+    {
+      "id": "CH05",
+      "title": "Order Management",
+      "printed_pages": [
+        107,
+        139
+      ],
+      "pdf_pages": [
+        133,
+        165
+      ],
+      "main_subjects": [
+        "order lines",
+        "allocations",
+        "currency",
+        "lifecycle snapshots"
+      ],
+      "dependencies": [
+        "CH02",
+        "CH03",
+        "CH04"
+      ],
+      "priority_score": 96,
+      "importance": "Must know",
+      "word_allocation": 1220,
+      "extraction_challenges": "Layout-sensitive diagrams and tables. Running headings and occasional watermark text."
+    },
+    {
+      "id": "CH06",
+      "title": "Customer Relationship Management",
+      "printed_pages": [
+        141,
+        171
+      ],
+      "pdf_pages": [
+        167,
+        197
+      ],
+      "main_subjects": [
+        "customer profile history",
+        "mini-dimensions",
+        "hierarchies"
+      ],
+      "dependencies": [
+        "CH03",
+        "CH04"
+      ],
+      "priority_score": 86,
+      "importance": "Should know",
+      "word_allocation": 865,
+      "extraction_challenges": "Layout-sensitive diagrams and tables. Running headings and occasional watermark text."
+    },
+    {
+      "id": "CH07",
+      "title": "Accounting",
+      "printed_pages": [
+        173,
+        186
+      ],
+      "pdf_pages": [
+        199,
+        212
+      ],
+      "main_subjects": [
+        "ledger balances",
+        "journal entries",
+        "budget alignment"
+      ],
+      "dependencies": [
+        "CH03",
+        "CH05"
+      ],
+      "priority_score": 75,
+      "importance": "Should know",
+      "word_allocation": 655,
+      "extraction_challenges": "Layout-sensitive diagrams and tables. Running headings and occasional watermark text."
+    },
+    {
+      "id": "CH08",
+      "title": "Human Resources Management",
+      "printed_pages": [
+        187,
+        198
+      ],
+      "pdf_pages": [
+        213,
+        224
+      ],
+      "main_subjects": [
+        "employee history",
+        "audit",
+        "keyword groups",
+        "surveys"
+      ],
+      "dependencies": [
+        "CH04"
+      ],
+      "priority_score": 69,
+      "importance": "Should know",
+      "word_allocation": 555,
+      "extraction_challenges": "Layout-sensitive diagrams and tables. Running headings and occasional watermark text."
+    },
+    {
+      "id": "CH09",
+      "title": "Financial Services",
+      "printed_pages": [
+        199,
+        215
+      ],
+      "pdf_pages": [
+        225,
+        241
+      ],
+      "main_subjects": [
+        "account bridges",
+        "balances",
+        "heterogeneous products"
+      ],
+      "dependencies": [
+        "CH03",
+        "CH04",
+        "CH06"
+      ],
+      "priority_score": 85,
+      "importance": "Should know",
+      "word_allocation": 800,
+      "extraction_challenges": "Layout-sensitive diagrams and tables. Running headings and occasional watermark text."
+    },
+    {
+      "id": "CH10",
+      "title": "Telecommunications and Utilities",
+      "printed_pages": [
+        217,
+        228
+      ],
+      "pdf_pages": [
+        243,
+        254
+      ],
+      "main_subjects": [
+        "design review",
+        "location",
+        "dimensional descriptive quality"
+      ],
+      "dependencies": [
+        "CH02",
+        "CH03"
+      ],
+      "priority_score": 62,
+      "importance": "Selective",
+      "word_allocation": 400,
+      "extraction_challenges": "Layout-sensitive diagrams and tables. Running headings and occasional watermark text."
+    },
+    {
+      "id": "CH11",
+      "title": "Transportation",
+      "printed_pages": [
+        229,
+        241
+      ],
+      "pdf_pages": [
+        255,
+        267
+      ],
+      "main_subjects": [
+        "travel grains",
+        "date roles",
+        "multiple time zones"
+      ],
+      "dependencies": [
+        "CH02",
+        "CH05"
+      ],
+      "priority_score": 70,
+      "importance": "Should know",
+      "word_allocation": 550,
+      "extraction_challenges": "Layout-sensitive diagrams and tables. Running headings and occasional watermark text."
+    },
+    {
+      "id": "CH12",
+      "title": "Education",
+      "printed_pages": [
+        243,
+        254
+      ],
+      "pdf_pages": [
+        269,
+        280
+      ],
+      "main_subjects": [
+        "factless events",
+        "coverage",
+        "admissions"
+      ],
+      "dependencies": [
+        "CH03",
+        "CH05"
+      ],
+      "priority_score": 80,
+      "importance": "Should know",
+      "word_allocation": 665,
+      "extraction_challenges": "Layout-sensitive diagrams and tables. Running headings and occasional watermark text."
+    },
+    {
+      "id": "CH13",
+      "title": "Health Care",
+      "printed_pages": [
+        255,
+        275
+      ],
+      "pdf_pages": [
+        281,
+        301
+      ],
+      "main_subjects": [
+        "billing grain",
+        "diagnoses",
+        "sparse measures",
+        "late arrivals"
+      ],
+      "dependencies": [
+        "CH04",
+        "CH05",
+        "CH09"
+      ],
+      "priority_score": 87,
+      "importance": "Should know",
+      "word_allocation": 830,
+      "extraction_challenges": "Layout-sensitive diagrams and tables. Running headings and occasional watermark text."
+    },
+    {
+      "id": "CH14",
+      "title": "Electronic Commerce",
+      "printed_pages": [
+        277,
+        304
+      ],
+      "pdf_pages": [
+        303,
+        330
+      ],
+      "main_subjects": [
+        "event/session grains",
+        "identity",
+        "enterprise integration"
+      ],
+      "dependencies": [
+        "CH03",
+        "CH05"
+      ],
+      "priority_score": 76,
+      "importance": "Should know",
+      "word_allocation": 660,
+      "extraction_challenges": "Layout-sensitive diagrams and tables. Running headings and occasional watermark text."
+    },
+    {
+      "id": "CH15",
+      "title": "Insurance",
+      "printed_pages": [
+        305,
+        330
+      ],
+      "pdf_pages": [
+        331,
+        356
+      ],
+      "main_subjects": [
+        "insurance bus",
+        "policies",
+        "claims and accident coverage"
+      ],
+      "dependencies": [
+        "CH03",
+        "CH04",
+        "CH05",
+        "CH09",
+        "CH12"
+      ],
+      "priority_score": 83,
+      "importance": "Should know",
+      "word_allocation": 700,
+      "extraction_challenges": "Layout-sensitive diagrams and tables. Running headings and occasional watermark text."
+    },
+    {
+      "id": "CH16",
+      "title": "Building the Data Warehouse",
+      "printed_pages": [
+        331,
+        369
+      ],
+      "pdf_pages": [
+        357,
+        395
+      ],
+      "main_subjects": [
+        "lifecycle",
+        "requirements",
+        "delivery",
+        "staging and deployment"
+      ],
+      "dependencies": [
+        "CH02",
+        "CH03",
+        "CH04",
+        "CH05"
+      ],
+      "priority_score": 90,
+      "importance": "Should know",
+      "word_allocation": 880,
+      "extraction_challenges": "Layout-sensitive diagrams and tables. Running headings and occasional watermark text."
+    },
+    {
+      "id": "CH17",
+      "title": "Present Imperatives and Future Outlook",
+      "printed_pages": [
+        371,
+        387
+      ],
+      "pdf_pages": [
+        397,
+        413
+      ],
+      "main_subjects": [
+        "accountability",
+        "resilience",
+        "performance indicators and dated outlook"
+      ],
+      "dependencies": [
+        "CH01",
+        "CH03",
+        "CH16"
+      ],
+      "priority_score": 54,
+      "importance": "Selective",
+      "word_allocation": 420,
+      "extraction_challenges": "Period-specific predictions and prescriptive infrastructure examples need contextual framing."
+    }
+  ]
+}

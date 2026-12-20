@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="336" viewBox="0 0 760 336" font-family="system-ui, sans-serif">
+<title>Choose the version effective on event day</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M1 1 L6 3.5 L1 6" fill="none" stroke="#567b70" stroke-width="1.1"/></marker></defs>
+<rect x="0" y="0" width="760" height="336" rx="0" fill="#f3f6f1" stroke="none" stroke-width="1.5"/>
+<rect x="25" y="27" width="5" height="30" rx="2" fill="#40927b" stroke="none" stroke-width="1.5"/>
+<text x="42" y="53" fill="#17332c" font-size="30" font-weight="750" text-anchor="start">Choose the version effective on event day</text>
+<text x="26" y="98" fill="#17332c" font-size="22" font-weight="750" text-anchor="start">SKU C17</text>
+<rect x="28" y="114" width="351" height="78" rx="10" fill="#e2edf7" stroke="#91afca" stroke-width="1.5"/>
+<rect x="379" y="114" width="353" height="78" rx="10" fill="#dcefe5" stroke="#82af9b" stroke-width="1.5"/>
+<text x="44" y="144" fill="#17332c" font-size="25" font-weight="700" text-anchor="start">410  ·  Pantry</text>
+<text x="44" y="174" fill="#455f56" font-size="20" font-weight="500" text-anchor="start">Until June 1 (exclusive)</text>
+<text x="396" y="144" fill="#17332c" font-size="25" font-weight="700" text-anchor="start">583  ·  Snacks</text>
+<text x="396" y="174" fill="#455f56" font-size="20" font-weight="500" text-anchor="start">From June 1 (inclusive)</text>
+<path d="M379 105 L379 216" fill="none" stroke="#567b70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+<path d="M237 235 L237 196" fill="none" stroke="#567b70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M596 235 L596 196" fill="none" stroke="#567b70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="237" y="264" fill="#17332c" font-size="22" font-weight="500" text-anchor="middle">May sale → 410</text>
+<text x="596" y="264" fill="#17332c" font-size="22" font-weight="500" text-anchor="middle">June sale → 583</text>
+<rect x="25" y="287" width="710" height="33" rx="7" fill="#dcefe5" stroke="#82af9b" stroke-width="1.5"/>
+<text x="38" y="310" fill="#0e4b38" font-size="20" font-weight="650" text-anchor="start">Late-arriving May sales still resolve to key 410.</text>
+</svg>

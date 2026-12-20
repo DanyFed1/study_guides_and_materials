@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="350" viewBox="0 0 760 350" font-family="system-ui, sans-serif">
+<title>One session, several page-event rows</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M1 1 L6 3.5 L1 6" fill="none" stroke="#567b70" stroke-width="1.1"/></marker></defs>
+<rect x="0" y="0" width="760" height="350" rx="0" fill="#f3f6f1" stroke="none" stroke-width="1.5"/>
+<rect x="25" y="27" width="5" height="30" rx="2" fill="#40927b" stroke="none" stroke-width="1.5"/>
+<text x="42" y="53" fill="#17332c" font-size="30" font-weight="750" text-anchor="start">One session, several page-event rows</text>
+<rect x="25" y="89" width="710" height="39" rx="7" fill="#174c40" stroke="none" stroke-width="1.5"/>
+<text x="36" y="115.5" fill="#ffffff" font-size="19" font-weight="700" text-anchor="start">Time</text>
+<text x="237" y="115.5" fill="#ffffff" font-size="19" font-weight="700" text-anchor="start">Session</text>
+<text x="403" y="115.5" fill="#ffffff" font-size="19" font-weight="700" text-anchor="start">Page event</text>
+<rect x="25" y="128" width="710" height="39" rx="2" fill="#e2edf7" stroke="#91afca" stroke-width="1.5"/>
+<text x="36" y="154.5" fill="#20456a" font-size="20" font-weight="650" text-anchor="start">09:03</text>
+<text x="237" y="154.5" fill="#20456a" font-size="20" font-weight="650" text-anchor="start">S9</text>
+<text x="403" y="154.5" fill="#20456a" font-size="20" font-weight="650" text-anchor="start">Search</text>
+<rect x="25" y="167" width="710" height="39" rx="2" fill="#e2edf7" stroke="#91afca" stroke-width="1.5"/>
+<text x="36" y="193.5" fill="#20456a" font-size="20" font-weight="650" text-anchor="start">09:04</text>
+<text x="237" y="193.5" fill="#20456a" font-size="20" font-weight="650" text-anchor="start">S9</text>
+<text x="403" y="193.5" fill="#20456a" font-size="20" font-weight="650" text-anchor="start">Product detail</text>
+<rect x="25" y="206" width="710" height="39" rx="2" fill="#e2edf7" stroke="#91afca" stroke-width="1.5"/>
+<text x="36" y="232.5" fill="#20456a" font-size="20" font-weight="650" text-anchor="start">09:08</text>
+<text x="237" y="232.5" fill="#20456a" font-size="20" font-weight="650" text-anchor="start">S9</text>
+<text x="403" y="232.5" fill="#20456a" font-size="20" font-weight="650" text-anchor="start">Checkout</text>
+<rect x="25" y="260" width="710" height="70" rx="12" fill="#174c40" stroke="#174c40" stroke-width="1.5"/>
+<text x="39" y="292" fill="#f7fcf9" font-size="22" font-weight="750" text-anchor="start">Session S9  ·  3 events  ·  entry page Search</text>
+<text x="39" y="321" fill="#f7fcf9" font-size="18" font-weight="500" text-anchor="start">Summary totals alone cannot recover the middle event.</text>
+</svg>

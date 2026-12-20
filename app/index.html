@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="<!--CSP-->">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title><!--TITLE--> · Technical Knowledge Playbook</title>
+<style><!--STYLE--></style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="#study/<!--FIRST-->" aria-label="<!--TITLE--> home"><span class="mark" aria-hidden="true">▦</span><span class="brand-name"><span class="brand-title"><!--BRAND--></span><small>Technical Knowledge Playbook</small></span></a>
+    <div class="search-wrap"><label class="sr-only" for="search">Search the playbook</label><input id="search" type="search" placeholder="Search concepts, rules, questions…" autocomplete="off" aria-controls="results" aria-expanded="false" role="combobox"><button id="clear" type="button" aria-label="Clear search" hidden>×</button><div id="results" hidden aria-label="Search results" role="listbox"></div></div>
+    <button id="theme" type="button" aria-pressed="false">Dark mode</button>
+  </div>
+  <div class="modebar"><button id="chapters-toggle" type="button" aria-expanded="false" aria-controls="rail">Chapters</button><nav id="modes" aria-label="Learning modes"></nav></div>
+</header>
+<div class="layout">
+  <aside id="rail" aria-label="Chapter navigation and progress">
+    <details class="progress"><summary>Learning progress</summary><div id="overview"></div><div class="row"><button id="export" type="button">Export</button><button id="import" type="button">Import</button><input id="import-file" type="file" accept=".json,application/json" hidden></div><p class="muted small" id="storage-note"></p><p id="notice" role="status"></p></details>
+    <nav id="chapters" aria-label="Chapters"></nav>
+  </aside>
+  <main id="main" tabindex="-1"></main>
+</div>
+<noscript><p>This edition uses JavaScript for navigation and review. Use the canonical Markdown edition for a text-only guide.</p></noscript>
+<dialog id="figure-dialog" aria-labelledby="figure-dialog-title">
+  <div class="figure-dialog-header"><h2 id="figure-dialog-title"></h2><form method="dialog"><button autofocus>Close</button></form></div>
+  <div class="figure-viewport" tabindex="0" role="region" aria-label="Enlarged figure, scroll to pan"><img alt=""></div>
+</dialog>
+<script id="knowledge" type="application/json"><!--DATA--></script>
+<script><!--APP--></script>
+</body>
+</html>

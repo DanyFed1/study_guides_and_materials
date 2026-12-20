@@ -1,0 +1,138 @@
+{
+  "chapters": {
+    "CH01": {
+      "extraction": "page-delimited",
+      "synthesis": "complete",
+      "source_validation": "page references and key passages checked",
+      "visuals": "sourced, authored and included"
+    },
+    "CH02": {
+      "extraction": "page-delimited",
+      "synthesis": "complete",
+      "source_validation": "page references and key passages checked",
+      "visuals": "sourced, authored and included"
+    },
+    "CH03": {
+      "extraction": "page-delimited",
+      "synthesis": "complete",
+      "source_validation": "page references and key passages checked",
+      "visuals": "sourced, authored and included"
+    },
+    "CH04": {
+      "extraction": "page-delimited",
+      "synthesis": "complete",
+      "source_validation": "page references and key passages checked",
+      "visuals": "sourced, authored and included"
+    },
+    "CH05": {
+      "extraction": "page-delimited",
+      "synthesis": "complete",
+      "source_validation": "page references and key passages checked",
+      "visuals": "sourced, authored and included"
+    },
+    "CH06": {
+      "extraction": "page-delimited",
+      "synthesis": "complete",
+      "source_validation": "page references and key passages checked",
+      "visuals": "sourced, authored and included"
+    },
+    "CH07": {
+      "extraction": "page-delimited",
+      "synthesis": "complete",
+      "source_validation": "page references and key passages checked",
+      "visuals": "sourced, authored and included"
+    },
+    "CH08": {
+      "extraction": "page-delimited",
+      "synthesis": "complete",
+      "source_validation": "page references and key passages checked",
+      "visuals": "sourced, authored and included"
+    },
+    "CH09": {
+      "extraction": "page-delimited",
+      "synthesis": "complete",
+      "source_validation": "page references and key passages checked",
+      "visuals": "sourced, authored and included"
+    },
+    "CH10": {
+      "extraction": "page-delimited",
+      "synthesis": "complete",
+      "source_validation": "page references and key passages checked",
+      "visuals": "sourced, authored and included"
+    },
+    "CH11": {
+      "extraction": "page-delimited",
+      "synthesis": "complete",
+      "source_validation": "page references and key passages checked",
+      "visuals": "sourced, authored and included"
+    },
+    "CH12": {
+      "extraction": "page-delimited",
+      "synthesis": "complete",
+      "source_validation": "page references and key passages checked",
+      "visuals": "sourced, authored and included"
+    },
+    "CH13": {
+      "extraction": "page-delimited",
+      "synthesis": "complete",
+      "source_validation": "page references and key passages checked",
+      "visuals": "sourced, authored and included"
+    },
+    "CH14": {
+      "extraction": "page-delimited",
+      "synthesis": "complete",
+      "source_validation": "page references and key passages checked",
+      "visuals": "sourced, authored and included"
+    },
+    "CH15": {
+      "extraction": "page-delimited",
+      "synthesis": "complete",
+      "source_validation": "page references and key passages checked",
+      "visuals": "sourced, authored and included"
+    },
+    "CH16": {
+      "extraction": "page-delimited",
+      "synthesis": "complete",
+      "source_validation": "page references and key passages checked",
+      "visuals": "sourced, authored and included"
+    },
+    "CH17": {
+      "extraction": "page-delimited",
+      "synthesis": "complete",
+      "source_validation": "page references and key passages checked",
+      "visuals": "sourced, authored and included"
+    }
+  },
+  "completed_chapters": [
+    "CH01",
+    "CH02",
+    "CH03",
+    "CH04",
+    "CH05",
+    "CH06",
+    "CH07",
+    "CH08",
+    "CH09",
+    "CH10",
+    "CH11",
+    "CH12",
+    "CH13",
+    "CH14",
+    "CH15",
+    "CH16",
+    "CH17"
+  ],
+  "remaining_chapters": [],
+  "application_build": "complete and verified with offline Chrome tests",
+  "outstanding_issues": [],
+  "known_limitations": [
+    "Browser QA used headless Chrome with viewport emulation.",
+    "Manual screen-reader and rendered print checks were outside this test run."
+  ],
+  "visuals": {
+    "count": 26,
+    "chapters_covered": 17,
+    "book_based": 25,
+    "external_supplements": 1
+  }
+}

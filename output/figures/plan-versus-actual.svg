@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="339" viewBox="0 0 760 339" font-family="system-ui, sans-serif">
+<title>Compare actuals and plan at the same grain</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M1 1 L6 3.5 L1 6" fill="none" stroke="#567b70" stroke-width="1.1"/></marker></defs>
+<rect x="0" y="0" width="760" height="339" rx="0" fill="#f3f6f1" stroke="none" stroke-width="1.5"/>
+<rect x="25" y="27" width="5" height="30" rx="2" fill="#40927b" stroke="none" stroke-width="1.5"/>
+<text x="42" y="53" fill="#17332c" font-size="30" font-weight="750" text-anchor="start">Compare actuals and plan at the same grain</text>
+<rect x="25" y="82" width="277" height="94" rx="12" fill="#e2edf7" stroke="#91afca" stroke-width="1.5"/>
+<text x="39" y="114" fill="#20456a" font-size="22" font-weight="750" text-anchor="start">Actuals</text>
+<text x="39" y="143" fill="#455f56" font-size="18" font-weight="500" text-anchor="start">Daily entries and cost</text>
+<text x="39" y="165" fill="#455f56" font-size="18" font-weight="500" text-anchor="start">centers</text>
+<rect x="25" y="185" width="277" height="94" rx="12" fill="#dcefe5" stroke="#82af9b" stroke-width="1.5"/>
+<text x="39" y="217" fill="#0e4b38" font-size="22" font-weight="750" text-anchor="start">Budget</text>
+<text x="39" y="246" fill="#455f56" font-size="18" font-weight="500" text-anchor="start">Quarter and department</text>
+<path d="M302 127 H346 V188 H378" fill="none" stroke="#567b70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M302 232 H346 V188" fill="none" stroke="#567b70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="379" y="118" width="356" height="126" rx="12" fill="#174c40" stroke="#174c40" stroke-width="1.5"/>
+<text x="393" y="150" fill="#f7fcf9" font-size="22" font-weight="750" text-anchor="start">Department × fiscal quarter</text>
+<text x="393" y="179" fill="#f7fcf9" font-size="19" font-weight="500" text-anchor="start">Actual 12,000</text>
+<text x="393" y="202" fill="#f7fcf9" font-size="19" font-weight="500" text-anchor="start"> Plan 10,000</text>
+<text x="393" y="225" fill="#f7fcf9" font-size="19" font-weight="500" text-anchor="start"> Variance +2,000</text>
+<rect x="25" y="290" width="710" height="33" rx="7" fill="#dcefe5" stroke="#82af9b" stroke-width="1.5"/>
+<text x="38" y="313" fill="#0e4b38" font-size="20" font-weight="650" text-anchor="start">Map cost center and currency before the comparison.</text>
+</svg>

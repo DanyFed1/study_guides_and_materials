@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.pdf
+**/workspace/extractions/
+*-progress.json
+.env
+.env.*
+!.env.example
+.envrc
+.ssh/
+.aws/
+*.pem
+*.key
+*.p12
+*.pfx

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="359" viewBox="0 0 760 359" font-family="system-ui, sans-serif">
+<title>Expand a subtree without double-counting</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M1 1 L6 3.5 L1 6" fill="none" stroke="#567b70" stroke-width="1.1"/></marker></defs>
+<rect x="0" y="0" width="760" height="359" rx="0" fill="#f3f6f1" stroke="none" stroke-width="1.5"/>
+<rect x="25" y="27" width="5" height="30" rx="2" fill="#40927b" stroke="none" stroke-width="1.5"/>
+<text x="42" y="53" fill="#17332c" font-size="30" font-weight="750" text-anchor="start">Expand a subtree without double-counting</text>
+<path d="M133 133 V163 H80 V193 M133 163 H188 V193" fill="none" stroke="#567b70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="65" y="79" width="136" height="54" rx="12" fill="#174c40" stroke="#174c40" stroke-width="1.5"/>
+<text x="79" y="111" fill="#f7fcf9" font-size="22" font-weight="750" text-anchor="start">Parent A</text>
+<rect x="25" y="193" width="110" height="59" rx="12" fill="#e2edf7" stroke="#91afca" stroke-width="1.5"/>
+<text x="39" y="225" fill="#20456a" font-size="22" font-weight="750" text-anchor="start">Unit B</text>
+<rect x="143" y="193" width="110" height="59" rx="12" fill="#dcefe5" stroke="#82af9b" stroke-width="1.5"/>
+<text x="157" y="225" fill="#0e4b38" font-size="22" font-weight="750" text-anchor="start">Unit C</text>
+<rect x="300" y="78" width="435" height="44" rx="7" fill="#174c40" stroke="none" stroke-width="1.5"/>
+<text x="311" y="107.0" fill="#ffffff" font-size="19" font-weight="700" text-anchor="start">Ancestor</text>
+<text x="449" y="107.0" fill="#ffffff" font-size="19" font-weight="700" text-anchor="start">Descendant</text>
+<text x="612" y="107.0" fill="#ffffff" font-size="19" font-weight="700" text-anchor="start">Distance</text>
+<rect x="300" y="122" width="435" height="44" rx="2" fill="#dcefe5" stroke="#82af9b" stroke-width="1.5"/>
+<text x="311" y="151.0" fill="#0e4b38" font-size="20" font-weight="650" text-anchor="start">A</text>
+<text x="449" y="151.0" fill="#0e4b38" font-size="20" font-weight="650" text-anchor="start">A</text>
+<text x="612" y="151.0" fill="#0e4b38" font-size="20" font-weight="650" text-anchor="start">0</text>
+<rect x="300" y="166" width="435" height="44" rx="2" fill="#ffffff" stroke="#d1dcd5" stroke-width="1.5"/>
+<text x="311" y="195.0" fill="#18352e" font-size="20" font-weight="500" text-anchor="start">A</text>
+<text x="449" y="195.0" fill="#18352e" font-size="20" font-weight="500" text-anchor="start">B</text>
+<text x="612" y="195.0" fill="#18352e" font-size="20" font-weight="500" text-anchor="start">1</text>
+<rect x="300" y="210" width="435" height="44" rx="2" fill="#ffffff" stroke="#d1dcd5" stroke-width="1.5"/>
+<text x="311" y="239.0" fill="#18352e" font-size="20" font-weight="500" text-anchor="start">A</text>
+<text x="449" y="239.0" fill="#18352e" font-size="20" font-weight="500" text-anchor="start">C</text>
+<text x="612" y="239.0" fill="#18352e" font-size="20" font-weight="500" text-anchor="start">1</text>
+<rect x="300" y="254" width="435" height="44" rx="2" fill="#e2edf7" stroke="#91afca" stroke-width="1.5"/>
+<text x="311" y="283.0" fill="#20456a" font-size="20" font-weight="650" text-anchor="start">B</text>
+<text x="449" y="283.0" fill="#20456a" font-size="20" font-weight="650" text-anchor="start">B</text>
+<text x="612" y="283.0" fill="#20456a" font-size="20" font-weight="650" text-anchor="start">0</text>
+<rect x="25" y="310" width="710" height="33" rx="7" fill="#dcefe5" stroke="#82af9b" stroke-width="1.5"/>
+<text x="38" y="333" fill="#0e4b38" font-size="20" font-weight="650" text-anchor="start">A and B as roots both reach B. Use distinct members for the union.</text>
+</svg>

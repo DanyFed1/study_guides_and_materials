@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="371" viewBox="0 0 760 371" font-family="system-ui, sans-serif">
+<title>Separate diagnosis impact from allocation</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M1 1 L6 3.5 L1 6" fill="none" stroke="#567b70" stroke-width="1.1"/></marker></defs>
+<rect x="0" y="0" width="760" height="371" rx="0" fill="#f3f6f1" stroke="none" stroke-width="1.5"/>
+<rect x="25" y="27" width="5" height="30" rx="2" fill="#40927b" stroke="none" stroke-width="1.5"/>
+<text x="42" y="53" fill="#17332c" font-size="30" font-weight="750" text-anchor="start">Separate diagnosis impact from allocation</text>
+<rect x="25" y="114" width="247" height="110" rx="12" fill="#174c40" stroke="#174c40" stroke-width="1.5"/>
+<text x="39" y="146" fill="#f7fcf9" font-size="22" font-weight="750" text-anchor="start">Bill line L8</text>
+<text x="39" y="175" fill="#f7fcf9" font-size="19" font-weight="500" text-anchor="start">Billed 200</text>
+<text x="39" y="198" fill="#f7fcf9" font-size="19" font-weight="500" text-anchor="start"> Diagnosis group G3</text>
+<path d="M272 169 H322 V126 H364" fill="none" stroke="#567b70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M322 169 V236 H364" fill="none" stroke="#567b70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="365" y="82" width="370" height="91" rx="12" fill="#e2edf7" stroke="#91afca" stroke-width="1.5"/>
+<text x="379" y="114" fill="#20456a" font-size="22" font-weight="750" text-anchor="start">Diagnosis X · weight 60%</text>
+<text x="379" y="143" fill="#455f56" font-size="19" font-weight="500" text-anchor="start">Impact 200 · allocation 120</text>
+<rect x="365" y="193" width="370" height="91" rx="12" fill="#dcefe5" stroke="#82af9b" stroke-width="1.5"/>
+<text x="379" y="225" fill="#0e4b38" font-size="22" font-weight="750" text-anchor="start">Diagnosis Y · weight 40%</text>
+<text x="379" y="254" fill="#455f56" font-size="19" font-weight="500" text-anchor="start">Impact 200 · allocation 80</text>
+<rect x="25" y="322" width="710" height="33" rx="7" fill="#dcefe5" stroke="#82af9b" stroke-width="1.5"/>
+<text x="38" y="345" fill="#0e4b38" font-size="20" font-weight="650" text-anchor="start">Allocated amounts sum to 200. Impact amounts overlap.</text>
+</svg>
